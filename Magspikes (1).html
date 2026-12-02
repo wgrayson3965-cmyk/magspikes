@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Magspikes</title>
+<style>
+:root{--bg:#08090b;--fg:#c9ccd1;--mute:#6b7078;--line:#1a1d22;--tone:#3a3f47;--glow:#14171c;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--fg);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+section{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12vh 8vw;position:relative}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 45% at 50% 55%,var(--glow),transparent 70%)}
+.eyebrow{font-size:11px;letter-spacing:.5em;text-transform:uppercase;color:var(--mute)}
+h1{font-size:clamp(40px,12vw,132px);font-weight:800;letter-spacing:.14em;margin:.35em 0 .3em;padding-left:.14em;color:var(--fg);position:relative}
+.sub{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--mute);position:relative}
+.cue{position:absolute;bottom:calc(5vh + env(safe-area-inset-bottom,0px));width:1px;height:48px;background:linear-gradient(var(--mute),transparent);animation:pulse 2.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.2}50%{opacity:1}}
+.fade{opacity:0;transform:translateY(24px);transition:opacity 1.4s ease,transform 1.4s ease}
+.fade.in{opacity:1;transform:none}
+.hero .fade{transition-delay:.2s}
+h2{font-size:clamp(26px,5vw,52px);font-weight:700;letter-spacing:.04em;line-height:1.15;max-width:16ch}
+p.lead{margin-top:1.6em;max-width:34ch;line-height:1.7;color:var(--mute);font-size:15px}
+.stage{width:min(520px,86vw);margin-top:6vh}
+.stage svg{width:100%;height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.7))}
+.sw{display:flex;gap:18px;margin-top:5vh;flex-wrap:wrap;justify-content:center}
+.sw button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);cursor:pointer;padding:0;outline-offset:5px;transition:transform .3s}
+.sw button:hover,.sw button[aria-pressed=true]{transform:scale(1.2);border-color:var(--mute)}
+.cname{margin-top:2.2em;font-size:11px;letter-spacing:.4em;text-transform:uppercase;color:var(--mute);min-height:1em}
+.specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);width:min(820px,100%);margin-top:8vh;border:1px solid var(--line)}
+.specs div{background:var(--bg);padding:42px 20px}
+.specs b{display:block;font-size:30px;font-weight:300;letter-spacing:.1em;color:var(--fg)}
+.specs span{display:block;margin-top:12px;font-size:10px;letter-spacing:.35em;text-transform:uppercase;color:var(--mute)}
+.cta{margin-top:7vh;padding:16px 44px;border:1px solid var(--tone);color:var(--fg);background:none;font-size:11px;letter-spacing:.45em;text-transform:uppercase;cursor:pointer;transition:background .5s,border-color .5s}
+.cta:hover{background:var(--glow);border-color:var(--mute)}
+footer{padding:6vh 8vw calc(6vh + env(safe-area-inset-bottom,0px));text-align:center;font-size:10px;letter-spacing:.4em;color:var(--tone);text-transform:uppercase}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#08090b}}
+:root[data-theme="dark"]{--bg:#08090b}
+@media (prefers-reduced-motion:reduce){.fade{transition:none;opacity:1;transform:none}.cue{animation:none}}
+</style>
+</head>
+<body>
+<section class="hero">
+  <div class="eyebrow fade">Track &amp; Field</div>
+  <h1 class="fade">MAGSPIKES</h1>
+  <div class="sub fade">Cover. Clamp. Go.</div>
+  <div class="cue"></div>
+</section>
+
+<section>
+  <h2 class="fade">Silence before the gun.</h2>
+  <p class="lead fade">A magnetic slide-clamp spike cover. It seals over your spikes in a quiet click and releases with one sideways glide.</p>
+  <div class="stage fade">
+    <svg viewBox="0 0 520 300" role="img" aria-label="Magspikes cover">
+      <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" id="c1" stop-color="#4a4f58"/><stop offset="1" id="c2" stop-color="#1f2227"/></linearGradient>
+      </defs>
+      <path d="M60 150C60 70 150 40 270 44c110 4 190 30 190 106s-90 110-200 110S60 230 60 150Z" fill="url(#g)"/>
+      <path d="M60 150C60 70 150 40 270 44c110 4 190 30 190 106s-90 110-200 110S60 230 60 150Z" fill="none" stroke="#ffffff10"/>
+      <g fill="#00000066"><circle cx="150" cy="120" r="7"/><circle cx="150" cy="180" r="7"/><circle cx="230" cy="100" r="7"/><circle cx="230" cy="200" r="7"/><circle cx="310" cy="105" r="7"/><circle cx="310" cy="195" r="7"/><circle cx="385" cy="130" r="7"/><circle cx="385" cy="170" r="7"/></g>
+      <rect x="96" y="140" width="330" height="20" rx="10" fill="#0a0b0d" stroke="#ffffff14"/>
+      <rect x="250" y="136" width="52" height="28" rx="8" fill="#2b2f36" stroke="#ffffff22"/>
+      <g stroke="#6b7078" stroke-width="1.5" stroke-linecap="round"><path d="M268 150h16"/><path d="M276 144v12"/></g>
+    </svg>
+  </div>
+  <div class="sw fade" id="sw" role="group" aria-label="Colorway"></div>
+  <div class="cname" id="cn"></div>
+</section>
+
+<section>
+  <h2 class="fade">Built for the dark.</h2>
+  <div class="specs fade">
+    <div><b>0.6s</b><span>Slide on</span></div>
+    <div><b>N52</b><span>Magnet grade</span></div>
+    <div><b>38g</b><span>Per pair</span></div>
+    <div><b>1:1</b><span>Spike fit</span></div>
+  </div>
+  <button class="cta fade" id="cta">Notify me</button>
+</section>
+
+<footer>Magspikes &middot; Coming soon</footer>
+
+<script>
+var cols=[["Obsidian","#3a3f47","#16181c"],["Slate","#4b5563","#1f2937"],["Ash","#6b6f76","#33363b"],["Moss","#3f4a3d","#1b211a"],["Dusk","#4a4458","#1f1c28"],["Ember","#5a3f3b","#241716"]];
+var sw=document.getElementById("sw"),cn=document.getElementById("cn");
+function pick(i,b){document.getElementById("c1").setAttribute("stop-color",cols[i][1]);document.getElementById("c2").setAttribute("stop-color",cols[i][2]);cn.textContent=cols[i][0];[].forEach.call(sw.children,function(x){x.setAttribute("aria-pressed",x===b)})}
+cols.forEach(function(c,i){var b=document.createElement("button");b.style.background="linear-gradient(135deg,"+c[1]+","+c[2]+")";b.setAttribute("aria-label",c[0]);b.onclick=function(){pick(i,b)};sw.appendChild(b)});
+pick(0,sw.children[0]);
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.2});
+[].forEach.call(document.querySelectorAll(".fade"),function(el){io.observe(el)});
+document.getElementById("cta").onclick=function(){this.textContent="You\u2019re on the list"};
+</script>
+</body>
+</html>
